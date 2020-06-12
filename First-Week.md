@@ -12,6 +12,15 @@ RPi:
 Arduino:
     [Radio Arduino Tutorial (Feather board)](https://learn.adafruit.com/adafruit-feather-32u4-radio-with-rfm69hcw-module)
 
+Git:
+    [basic branching, merging](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+
+Flask:
+    [Flask app tutorial](https://medium.com/bhavaniravi/build-your-1st-python-web-app-with-flask-b039d11f101c)
+
+Django:
+    [Library catalog app tutorial](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
+
 ## Skills/Experience
 
 
