@@ -8,7 +8,7 @@
     sensor data saved to database
     data access/visualization web server
         
-### Weekly meetings, Daily slack check-ins
+### Weekly meetings, slack ccommunication
     Zoom meetings, slack organization
     Git: central code repository + wiki
     
