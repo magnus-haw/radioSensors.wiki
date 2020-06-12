@@ -6,20 +6,32 @@
         RPi setup (ssh, install python, OLED display)
 
 ## Tutorials to read:
-RPi:
-    [Raspberry Pi Radio Bonnet Tutorial](https://learn.adafruit.com/adafruit-radio-bonnets)
+### Electronics:
 
-Arduino:
-    [Radio Arduino Tutorial (Feather board)](https://learn.adafruit.com/adafruit-feather-32u4-radio-with-rfm69hcw-module)
+[Breadboards](http://wiring.org.co/learning/tutorials/breadboard/)
 
-Git:
-    [basic branching, merging](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+[Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/all)
 
-Flask:
-    [Todo app tutorial](https://medium.com/bhavaniravi/build-your-1st-python-web-app-with-flask-b039d11f101c)
+### RPi:
 
-Django:
-    [Library catalog app tutorial](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
+[RPi Zero W setup](https://learn.sparkfun.com/tutorials/getting-started-with-the-raspberry-pi-zero-wireless/all)
+
+[Raspberry Pi Radio Bonnet Tutorial](https://learn.adafruit.com/adafruit-radio-bonnets)
+
+### Arduino:
+
+[Radio Arduino Tutorial (Feather board)](https://learn.adafruit.com/adafruit-feather-32u4-radio-with-rfm69hcw-module)
+
+### Git:
+
+[basic branching, merging](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+
+### Python web devel:
+
+[Flask todo app tutorial](https://medium.com/bhavaniravi/build-your-1st-python-web-app-with-flask-b039d11f101c)
+
+[Django library catalog app tutorial](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
+
 
 ## Skills/Experience
 
