@@ -1,0 +1,1 @@
+![Parts](https://drive.google.com/file/d/1zCX1gj_YRJcJ2Wmy9sOHFdY-bF4L72us/view?usp=sharing)
