@@ -20,7 +20,7 @@
 
 ### Arduino:
 
-[Radio Arduino Tutorial (Feather board)](https://learn.adafruit.com/adafruit-feather-32u4-radio-with-rfm69hcw-module)
+[Radio Arduino Tutorial (Feather board)](https://learn.adafruit.com/adafruit-feather-m0-radio-with-rfm69-packet-radio/using-with-arduino-ide)
 
 ### Git:
 
