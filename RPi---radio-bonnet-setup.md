@@ -7,11 +7,12 @@
 6. Update packages (sudo apt-get update, sudo apt-get upgrade)
 7. Review basic bash terminal commands (ls, cd, chmod, man, ~, .., grep, sudo, history)
 
-## Setup DHT-22 sensor
-1. Follow [tutorial](https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging)
-
 ## Setup Radio Bonnet module
 1. Follow [Adafruit tutorial](https://learn.adafruit.com/adafruit-radio-bonnets/overview)
 2. Get OLED working
 * display Hello World!
 * display RPi IP address
+
+## Setup DHT-22 sensor
+1. Solder 3 header pins to 3V, GND, and GPIO #4 pins on bonnet
+2. Follow [tutorial](https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging)
