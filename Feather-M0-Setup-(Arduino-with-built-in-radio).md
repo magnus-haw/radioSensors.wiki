@@ -26,7 +26,7 @@ DHT-11 or DHT-221
  
  
 ## 3. Setup OLED display (I2C protocol)
-* follow [Adafruit tutorial](https://learn.adafruit.com/dht)
+* follow [Adafruit tutorial](https://learn.adafruit.com/monochrome-oled-breakouts)
 * display Hello World on OLED
 * display sensor data on OLED
      
