@@ -43,14 +43,18 @@ Barebones Flask Example:
 
 ## Adding database and defining a schema
 
-The next step is to define a data schema and save the collected measurements into a database 
+The next step is to define a data schema and save the collected measurements into a database. We will be using a SQLite database and use the object-relation-mapper (ORM) SQLAlchemy. This ORM provides a python api for accessing the database so you don't have to use/learn SQL/SQLite in detail (so don't spend too much time on the SQL/SQLite tutorials). 
 
 Tutorials:
-* [SQLAlchemy]() 
+* [Long SQL introduction/tutorial](https://www.w3schools.com/sql/sql_intro.asp)
+* [SQLite python tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-the-sqlite3-module-in-python-3)
+* [What is an ORM?](https://blog.bitsrc.io/what-is-an-orm-and-why-you-should-use-it-b2b6f75f5e2a)
+* [SQLAlchemy standalone tutorial](https://www.sqlalchemy.org/library.html#tutorials) 
+* [Flask-SQLAlchemy tutorial](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)
 
 Tasks:
 
-* Come up with a database schema for 2 temperature sensors
+* Come up with a database schema for 2 temperature sensors (e.g. experiment -> sensor -> point -> (time + value) ).
 * Implement the schema using SQLAlchemy & create an appropriate SQLite database
 * Create read/write functions to connect the database to the Flask app
 
