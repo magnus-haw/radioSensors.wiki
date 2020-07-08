@@ -46,7 +46,6 @@ Barebones Flask Example:
 The next step is to define a data schema and save the collected measurements into a database 
 
 Tutorials:
-* [URL queries](https://en.wikipedia.org/wiki/Query_string)
 * [SQLAlchemy]() 
 
 Tasks:
@@ -55,15 +54,20 @@ Tasks:
 * Implement the schema using SQLAlchemy & create an appropriate SQLite database
 * Create read/write functions to connect the database to the Flask app
 
-## Adding the RESTful service for data extraction
-The last step is adding the ability to retrieve data using a predetermined link pattern: e.g. locallhost:5000/exp1/tmp1/
+## Adding a web service for data extraction
+The last step is adding the ability to retrieve data using url query patterns: e.g. https://locallhost:5000/?name=myexperiment&sensor=tmp1
+This would create functions which can retrieve specific information from the database.  
 
 Tutorials:
 
+
+* [URL queries](https://en.wikipedia.org/wiki/Query_string)
+* [Flask url query tutorial](https://pythonise.com/series/learning-flask/flask-query-strings)
 * [Barebones Flask-RESTful tutorial](https://pythonbasics.org/flask-rest-api/) 
 * [Flask-RESTful website/tutorial](https://flask-restful.readthedocs.io/en/latest/)
 
 Tasks:
 
-* Design a RESTful interface for the database schema developed in the previous step
-* 
+* Design a query interface for the database schema developed in the previous step
+* Determine what control features are of interest besides data retrieval
+* Explore how Flask-RESTful might be used/useful for interfacing with the database/sensors (e.g. starting/stopping data collection, naming, deletion etc.)
