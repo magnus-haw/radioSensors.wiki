@@ -10,17 +10,34 @@ The construction of this Flask app is broken down into several steps as describe
 
 ## Basic Server framework
 
-To learn the basics of the Flask web framework we will first develop a simple webpage which displays a temperature measurement without including a database. 
+To learn the basics of the Flask web framework we will first develop a simple webpage which displays a temperature measurement without including a database. The following tutorials are provided to familiarize oneself with the Flask framework.
 
 Tutorials:
 
-Object oriented programming [tutorial](https://realpython.com/python3-object-oriented-programming/)
-Flask ToDo app tutorial
+* [Flask blog tutorial](https://flask.palletsprojects.com/en/1.1.x/tutorial/)
+* [Flask ToDo app tutorial](https://medium.com/bhavaniravi/build-your-1st-python-web-app-with-flask-b039d11f101c)
+* [Python object oriented programming tutorial](https://realpython.com/python3-object-oriented-programming/)
 
 Tasks:
-Develop python functions to acquire sensor data
-Develop barebones Flask app able to serve a webpage displaying sensor data
 
+* Develop python functions to acquire sensor data
+* Develop barebones Flask app able to serve a webpage displaying sensor data
+
+Barebones Flask Example: 
+> from flask import Flask
+>
+> app = Flask(__name__)
+>
+> @app.route('/')
+>
+> def hello_world():
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return str(myTempValue())
+>
+>
+> def myTempValue():
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return "code to get temp here"
 
 ## Adding database and defining a schema
 
