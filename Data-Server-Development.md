@@ -16,12 +16,14 @@ Tutorials:
 
 * [Flask blog tutorial](https://flask.palletsprojects.com/en/1.1.x/tutorial/)
 * [Flask ToDo app tutorial](https://medium.com/bhavaniravi/build-your-1st-python-web-app-with-flask-b039d11f101c)
-* [Python object oriented programming tutorial](https://realpython.com/python3-object-oriented-programming/)
+* [Flask html template tutorial](https://www.digitalocean.com/community/tutorials/how-to-make-a-web-application-using-flask-in-python-3)
+* Flask graphing api [tutorial](https://towardsdatascience.com/python-plotting-api-expose-your-scientific-python-plots-through-a-flask-api-31ec7555c4a8) / [repository](https://gitlab.com/dice89/python-plotting-api)
 
 Tasks:
 
 * Develop python functions to acquire sensor data
 * Develop barebones Flask app able to serve a webpage displaying sensor data
+* Create a simple html template to show the sensor data on a webpage
 
 Barebones Flask Example: 
 > from flask import Flask
@@ -44,15 +46,24 @@ Barebones Flask Example:
 The next step is to define a data schema and save the collected measurements into a database 
 
 Tutorials:
-SQLAlchemy 
+* [URL queries](https://en.wikipedia.org/wiki/Query_string)
+* [SQLAlchemy]() 
 
 Tasks:
-Come up with a schema for 2 temperature sensors
+
+* Come up with a database schema for 2 temperature sensors
+* Implement the schema using SQLAlchemy & create an appropriate SQLite database
+* Create read/write functions to connect the database to the Flask app
 
 ## Adding the RESTful service for data extraction
+The last step is adding the ability to retrieve data using a predetermined link pattern: e.g. locallhost:5000/exp1/tmp1/
 
 Tutorials:
-RESTful overview
-Flask RESTful tutorial 
+
+* [Barebones Flask-RESTful tutorial](https://pythonbasics.org/flask-rest-api/) 
+* [Flask-RESTful website/tutorial](https://flask-restful.readthedocs.io/en/latest/)
 
 Tasks:
+
+* Design a RESTful interface for the database schema developed in the previous step
+* 
