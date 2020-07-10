@@ -15,7 +15,7 @@ To learn the basics of the Flask web framework we will first develop a simple we
 Tutorials:
 
 * [Flask blog tutorial](https://flask.palletsprojects.com/en/1.1.x/tutorial/)
-* [Flask ToDo app tutorial](https://medium.com/bhavaniravi/build-your-1st-python-web-app-with-flask-b039d11f101c)
+* [Flask ToDo app tutorial <- very broken](https://medium.com/bhavaniravi/build-your-1st-python-web-app-with-flask-b039d11f101c) [working example here](https://github.com/bhavaniravi/flask-tutorial)
 * [Flask html template tutorial](https://www.digitalocean.com/community/tutorials/how-to-make-a-web-application-using-flask-in-python-3)
 * Flask graphing api [tutorial](https://towardsdatascience.com/python-plotting-api-expose-your-scientific-python-plots-through-a-flask-api-31ec7555c4a8) / [repository](https://gitlab.com/dice89/python-plotting-api)
 
