@@ -50,7 +50,7 @@ Tutorials:
 * [SQLite python tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-the-sqlite3-module-in-python-3)
 * [What is an ORM?](https://blog.bitsrc.io/what-is-an-orm-and-why-you-should-use-it-b2b6f75f5e2a)
 * [SQLAlchemy standalone tutorial](https://www.pythoncentral.io/introductory-tutorial-python-sqlalchemy/)
-* [SQLAlchemy full overview/documentation](https://docs.sqlalchemy.org/en/13/orm/tutorial.html)
+* [**SQLAlchemy full overview/documentation** <- most important](https://docs.sqlalchemy.org/en/13/orm/tutorial.html)
 * [Flask-SQLAlchemy tutorial](https://flask-sqlalchemy.palletsprojects.com/en/2.x/)
 
 Tasks:
