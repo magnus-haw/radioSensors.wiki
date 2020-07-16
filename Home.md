@@ -3,8 +3,8 @@
 ## Project Management
 
 ### Project goals/requirements
-    central RPi hub with satellite radio ICs using sensors
-    communication protocal for time-resolved data
+    central RPi hub with satellite radio tethered sensors
+    RFM69 radio communication protocol
     sensor data saved to database
     data access/visualization web server
         
