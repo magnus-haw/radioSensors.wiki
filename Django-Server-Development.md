@@ -14,9 +14,8 @@ To learn the basics of the Django web framework we will first develop a simple w
 
 Tutorials:
 
-* [Mozilla Django tutorial- detailed and extensive](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
-* [DjangoGirls Tutorial](https://tutorial.djangogirls.org/en/) <- simple blog
-* [Django Using Production Server/database](https://www.digitalocean.com/community/tutorials/how-to-make-a-web-application-using-flask-in-python-3)
+* [DjangoGirls Tutorial](https://tutorial.djangogirls.org/en/) <- simple blog app
+* [Mozilla Django tutorial](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django) <- library catalog app
 
 Tasks:
 
